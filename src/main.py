@@ -14,6 +14,7 @@ def show_menu() -> None:
     print("==============================")
 
 
+
 def main() -> None:
     expenses = load_expenses()
 
