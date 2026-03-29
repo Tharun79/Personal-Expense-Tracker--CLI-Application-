@@ -4,7 +4,7 @@ from tracker import add_expense, list_expenses, show_total, show_category_summar
 
 def show_menu() -> None:
     print("\n==============================")
-    print(" Personal Expense Tracker")
+    print(" Personal Expense Trackers")
     print("==============================")
     print("1) Add Expense")
     print("2) View All Expenses")
